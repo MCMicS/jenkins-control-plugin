@@ -220,6 +220,9 @@ dependencies {
         exclude group: 'com.fasterxml.jackson.core'
         exclude group: 'jaxen'
     }
+    // Bundle a maintained Jackson 2 version: Jenkins Client requires com.fasterxml.jackson,
+    // which may not be available to the plugin classloader (e.g. WebStorm 2026.3).
+    implementation('com.fasterxml.jackson.core:jackson-databind:2.21.10')
     implementation(group: 'xml-apis', name: 'xml-apis', version: '') {
         version {
             strictly "[1.4.01]"
