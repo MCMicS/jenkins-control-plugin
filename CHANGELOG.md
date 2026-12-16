@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Fix missing Jackson classes when connecting to Jenkins in WebStorm 2026.3 (\#802)
+
 ## [0.13.21]
 
 - \#649 Support Readonly Parameter Plugin (@nikrabaev)
